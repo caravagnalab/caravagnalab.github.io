@@ -5,8 +5,6 @@ title = "AI for clonal evolution under therapy"
 image = "assets/project-airc-bridge.png"
 image_alt = "Conceptual illustration of tumour clones evolving under treatment"
 lead = "Characterising genotype and phenotype clonal evolution of response to therapy with Artificial Intelligence."
-paper_group = "bridge"
-open = true
 facts = [
   { label = "Funding", value = "€100,000 · AIRC Foundation" },
   { label = "Programme", value = "BRIDGE Grant · Computational Biology" },
@@ -15,4 +13,3 @@ facts = [
 ]
 +++
 <p>This project develops learning strategies to connect genomic alterations, cellular phenotypes and therapeutic response. The objective is to identify the evolutionary changes that allow resistant populations to emerge and persist.</p>
-

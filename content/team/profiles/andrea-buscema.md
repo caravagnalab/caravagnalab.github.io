@@ -1,6 +1,5 @@
 +++
 name = "Andrea Buscema"
-display_name = "Andrea Buscema"
 category = "alumni"
 role = "Student"
 order = 103

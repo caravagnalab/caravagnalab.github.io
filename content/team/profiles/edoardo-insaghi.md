@@ -1,6 +1,5 @@
 +++
 name = "Edoardo Insaghi"
-display_name = "Edoardo Insaghi"
 category = "phd"
 role = "ADSAI · 2025–28"
 order = 30

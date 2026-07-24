@@ -1,6 +1,5 @@
 +++
 name = "Salvatore Milite"
-display_name = "Salvatore Milite"
 category = "alumni"
 role = "PhD researcher"
 order = 105

@@ -1,6 +1,5 @@
 +++
 name = "Brandon Hastings"
-display_name = "Brandon Hastings"
 category = "alumni"
 role = "Research associate"
 order = 106

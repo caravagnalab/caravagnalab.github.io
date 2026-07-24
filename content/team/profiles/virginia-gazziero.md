@@ -1,6 +1,5 @@
 +++
 name = "Virginia Gazziero"
-display_name = "Virginia Gazziero"
 category = "phd"
 role = "ADSAI · 2024–27"
 order = 25
@@ -10,7 +9,6 @@ research_interests = ["Functional genomics", "Cancer immunology", "Machine learn
 +++
 Sponsored by Toscana Life Sciences and co-supervised with Anna Kabanova.
 
-**Training**
 
 - MSc in Functional Genomics, University of Trieste.
 - BSc in Biotechnology, University of Insubria.

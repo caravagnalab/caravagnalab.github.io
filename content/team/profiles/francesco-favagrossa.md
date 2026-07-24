@@ -1,6 +1,5 @@
 +++
 name = "Francesco Favagrossa"
-display_name = "Francesco Favagrossa"
 category = "alumni"
 role = "Student"
 order = 131

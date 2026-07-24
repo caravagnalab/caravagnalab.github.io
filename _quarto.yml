@@ -4,8 +4,8 @@ project:
   render:
     - "*.qmd"
   pre-render:
-    - python3 scripts/build_example_papers.py
     - python3 scripts/build_projects_page.py
+    - python3 scripts/build_home_news.py
     - python3 scripts/build_talks_page.py
     - python3 scripts/build_join_opportunities.py
     - python3 scripts/build_team_page.py
@@ -14,7 +14,6 @@ project:
     - python3 scripts/build_featured_research_page.py
   resources:
     - content/images/**
-    - assets/papers.json
     - assets/software-catalog.json
     - assets/software-build.json
     - assets/scholar-publications.json

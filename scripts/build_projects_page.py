@@ -31,12 +31,8 @@ def project_card(record: dict, index: int) -> str:
 <div class="project-copy">
 <p class="project-lead">{html.escape(record["lead"])}</p>
 {record["body"]}
+</div>
 <dl class="project-facts">{facts}</dl>
-<div class="project-outputs">
-<p class="project-outputs-label">Example papers <span>changes on reload</span></p>
-<div class="project-paper-list" data-project-papers="{html.escape(record["paper_group"])}"></div>
-</div>
-</div>
 </div>
 </details>"""
 
@@ -62,7 +58,6 @@ title-block-banner: false
         + cards
         + """
 </div>
-<script src="assets/projects-papers.js" defer></script>
 :::
 """,
         encoding="utf-8",

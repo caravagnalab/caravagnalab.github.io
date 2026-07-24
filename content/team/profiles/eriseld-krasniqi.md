@@ -1,6 +1,5 @@
 +++
 name = "Eriseld Krasniqi"
-display_name = "Eriseld Krasniqi"
 category = "phd"
 role = "ADSAI · 2024–27"
 order = 26
@@ -11,7 +10,6 @@ research_interests = ["Clinical oncology", "Precision medicine", "Machine learni
 
 Sponsored by the IRCCS Regina Elena National Cancer Institute.
 
-**Training**
 
 - Degree in Medicine and Surgery, University of Rome Tor Vergata.
 - Specialty in Medical Oncology, University of Rome Tor Vergata.

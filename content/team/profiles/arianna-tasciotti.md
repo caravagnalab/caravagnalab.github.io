@@ -1,6 +1,5 @@
 +++
 name = "Arianna Tasciotti"
-display_name = "Arianna Tasciotti"
 category = "alumni"
 role = "PhD researcher"
 order = 108

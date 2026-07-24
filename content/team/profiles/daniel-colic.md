@@ -1,6 +1,5 @@
 +++
 name = "Daniel Colic"
-display_name = "Daniel Colic"
 category = "visiting"
 role = "2024"
 order = 80

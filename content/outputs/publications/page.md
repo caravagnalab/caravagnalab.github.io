@@ -21,7 +21,7 @@
 </nav>
 
 <div class="publications-view-panel" data-publications-panel="featured">
-{{< include content/outputs/publications/featured.md >}}
+{{< include includes/publications-featured.html >}}
 </div>
 
 <div class="publications-view-panel" data-publications-panel="all" hidden>

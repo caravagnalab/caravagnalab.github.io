@@ -159,7 +159,7 @@ def card(person: dict) -> str:
         f"{photo}"
         "<div>"
         f"{role}"
-        f'<h3>{html.escape(person["display_name"])}</h3>'
+        f'<h3>{html.escape(person["name"])}</h3>'
         f"{summary}"
         f'{links_html}{"".join(details)}'
         "</div></article>"

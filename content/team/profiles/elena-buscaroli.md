@@ -1,6 +1,5 @@
 +++
 name = "Elena Buscaroli"
-display_name = "Elena Buscaroli"
 category = "postdoctoral"
 order = 12
 photo = "content/team/images/elena-buscaroli.jpg"
@@ -9,7 +8,6 @@ research_interests = ["Bayesian inference of lineage evolution", "Cancer molecul
 thesis_title = "Bayesian inference of lineage evolution and molecular profiling in cancer and gene therapy"
 thesis_url = "https://tesidottorato.depositolegale.it/handle/20.500.14242/357311"
 +++
-**Training**
 
 - MSc in Data Science and Scientific Computing, University of Trieste.
 - BSc in Genetics, University of Bologna.

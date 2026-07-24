@@ -1,6 +1,5 @@
 +++
 name = "Davide Testa"
-display_name = "Davide Testa"
 category = "phd"
 role = "ADSAI · 2025–28"
 order = 20
@@ -11,7 +10,6 @@ research_interests = ["Computational immunology", "Allogeneic transplantation", 
 
 Co-supervised with Luca Vago at IRCCS San Raffaele.
 
-**Training**
 
 - Medicine, University of Pisa.
 - Specialty in Immunology, University of Pisa.

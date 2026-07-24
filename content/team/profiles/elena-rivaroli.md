@@ -1,6 +1,5 @@
 +++
 name = "Elena Rivaroli"
-display_name = "Elena Rivaroli"
 category = "phd"
 role = "ADSAI · 2024–27"
 order = 29
@@ -9,7 +8,6 @@ email = "elena.rivaroli@phd.units.it"
 research_interests = ["Machine learning", "Cancer genomics", "Scientific computing"]
 +++
 
-**Training**
 
 - MSc in Data Science and Scientific Computing, University of Trieste.
 - BSc in Computer Engineering.

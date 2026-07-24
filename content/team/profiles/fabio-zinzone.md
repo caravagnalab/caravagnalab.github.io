@@ -1,6 +1,5 @@
 +++
 name = "Fabio Zinzone"
-display_name = "Fabio Zinzone"
 category = "student"
 role = "AIRC4Youth · MSc · 2025"
 order = 41

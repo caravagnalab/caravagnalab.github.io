@@ -1,6 +1,5 @@
 +++
 name = "Eleonora Tiozzo"
-display_name = "Eleonora Tiozzo"
 category = "student"
 role = "MSc · 2026"
 order = 40

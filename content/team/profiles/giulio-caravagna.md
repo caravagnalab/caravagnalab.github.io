@@ -1,6 +1,5 @@
 +++
 name = "Giulio Caravagna"
-display_name = "Giulio Caravagna, PhD"
 category = "leadership"
 role = "Principal investigator"
 order = 1

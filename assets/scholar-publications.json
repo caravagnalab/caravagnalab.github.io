@@ -1326,7 +1326,7 @@
       "doi": "",
       "metadataSource": "Google Scholar",
       "metadataVersion": 3,
-      "doiChecked": false
+      "doiChecked": true
     },
     {
       "title": "Methods, computer-accessible medium and systems to model disease progression using biomedical data from multiple patients",

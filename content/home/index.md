@@ -115,21 +115,7 @@ Our research is made possible by the generous support of several institutions.
 </div>
 :::
 
-::: {.section-wrap .people-teaser}
-::: {.people-copy}
-<p class="eyebrow">Different backgrounds, one shared problem</p>
-
-## A computational lab with biological and clinical reach.
-
-Our group brings together researchers trained in computer science, data science, physics, biology and medicine. We are based in Trieste and collaborate internationally.
-
-[Meet the team](people.qmd){.text-link}
-:::
-
-::: {.people-image}
-<img src="assets/team-editorial-v2.png" alt="Members of the Caravagna Lab collaborating around computational models and biological data.">
-:::
-:::
+{{< include includes/home-news.html >}}
 
 ::: {.join-banner}
 <p class="eyebrow">Work with us</p>
@@ -138,5 +124,5 @@ Our group brings together researchers trained in computer science, data science,
 
 We welcome enquiries from prospective PhD students, postdoctoral researchers, thesis students and collaborators.
 
-[See opportunities](join.qmd){.button .button-light} [Contact Giulio](mailto:gcaravagna@units.it){.button .button-outline-light}
+[See opportunities](join.qmd){.button .button-light}
 :::

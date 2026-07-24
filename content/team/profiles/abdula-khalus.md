@@ -1,6 +1,5 @@
 +++
 name = "Abdula Khalus"
-display_name = "Abdula Khalus"
 category = "alumni"
 role = "Student"
 order = 111

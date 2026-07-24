@@ -1,6 +1,5 @@
 +++
 name = "Alice Antonello"
-display_name = "Alice Antonello"
 category = "postdoctoral"
 order = 11
 photo = "content/team/images/alice-antonello.jpg"
@@ -11,7 +10,6 @@ thesis_url = "https://tesidottorato.depositolegale.it/handle/20.500.14242/189363
 +++
 AIRC Postdoctoral Fellow (independent fellowship).
 
-**Training**
 
 - 2025, PhD in Applied Data Science & Artificial Intelligence, University of Trieste.
 - MSc in Quantitative and Computational Biology, University of Trento.

@@ -1,6 +1,5 @@
 +++
 name = "Lucrezia Patruno"
-display_name = "Lucrezia Patruno"
 category = "alumni"
 role = "PhD researcher"
 order = 109
