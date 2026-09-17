@@ -45,21 +45,29 @@ We begin with a biological or clinical question, help design the experiment, gen
 
 ::: {.research-pipeline-grid}
 ::: {.pipeline-step}
+<div class="pipeline-visual pipeline-visual-design" aria-hidden="true"></div>
+
 **DESIGN**
 
 Frame the question.
 :::
 ::: {.pipeline-step}
+<div class="pipeline-visual pipeline-visual-measure" aria-hidden="true"></div>
+
 **MEASURE**
 
 Generate the data.
 :::
 ::: {.pipeline-step}
+<div class="pipeline-visual pipeline-visual-infer" aria-hidden="true"></div>
+
 **INFER**
 
 Model the process.
 :::
 ::: {.pipeline-step}
+<div class="pipeline-visual pipeline-visual-validate" aria-hidden="true"></div>
+
 **VALIDATE**
 
 Test the explanation.

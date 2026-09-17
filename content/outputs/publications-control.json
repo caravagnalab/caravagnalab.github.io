@@ -16,6 +16,30 @@
       "cv"
     ],
     [
+      "10.1038/s41568-026-00973-5",
+      "A guide to understanding tumour evolution through the lens of population genetics",
+      "Nature Reviews Cancer",
+      2026,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
+      "10.1038/s41588-026-02666-z",
+      "Gene mutant dosage is associated with prognosis and metastatic tropism in 60,000 clinical cancer samples",
+      "Nature Genetics",
+      2026,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    [
       "10.1016/j.annonc.2025.06.003",
       "DNA methyltransferase 3A (DNMT3A) mutations and PD-(L) 1 blockade efficacy in non-small cell lung cancer",
       "Annals of Oncology",
@@ -347,7 +371,7 @@
       false,
       true,
       true,
-      true,
+      false,
       true,
       true
     ],
@@ -359,7 +383,7 @@
       false,
       true,
       true,
-      true,
+      false,
       true,
       true
     ],
@@ -431,7 +455,7 @@
       false,
       false,
       false,
-      true,
+      false,
       true,
       true
     ],
@@ -443,7 +467,7 @@
       false,
       false,
       false,
-      true,
+      false,
       true,
       true
     ],
@@ -455,7 +479,7 @@
       false,
       false,
       false,
-      true,
+      false,
       true,
       true
     ],
@@ -467,7 +491,7 @@
       false,
       false,
       false,
-      true,
+      false,
       true,
       true
     ],
@@ -479,7 +503,7 @@
       false,
       false,
       false,
-      true,
+      false,
       true,
       true
     ],
@@ -491,7 +515,7 @@
       false,
       false,
       false,
-      true,
+      false,
       true,
       true
     ],
@@ -503,7 +527,7 @@
       false,
       false,
       false,
-      true,
+      false,
       true,
       true
     ],
@@ -527,7 +551,7 @@
       false,
       false,
       false,
-      true,
+      false,
       true,
       true
     ],
@@ -539,7 +563,7 @@
       false,
       false,
       false,
-      true,
+      false,
       true,
       true
     ],
@@ -551,7 +575,7 @@
       false,
       false,
       false,
-      true,
+      false,
       true,
       true
     ],
@@ -563,7 +587,7 @@
       false,
       false,
       false,
-      true,
+      false,
       true,
       true
     ],
@@ -575,7 +599,7 @@
       false,
       false,
       false,
-      true,
+      false,
       true,
       true
     ],
@@ -587,7 +611,7 @@
       false,
       false,
       false,
-      true,
+      false,
       true,
       true
     ],
@@ -599,7 +623,7 @@
       false,
       false,
       false,
-      true,
+      false,
       true,
       true
     ],
