@@ -3,7 +3,7 @@ name = "Davide Testa"
 category = "phd"
 role = "ADSAI · 2025–28"
 order = 20
-photo = "content/team/images/davide-testa.jpg"
+photo = "content/team/images/whiteboard/davide-testa.webp"
 email = "davide.testa@phd.units.it"
 research_interests = ["Computational immunology", "Allogeneic transplantation", "Cancer evolution and treatment response"]
 +++

@@ -1,7 +1,7 @@
 +++
 name = "Katsiaryna Davydzenka"
 category = "alumni"
-role = "PhD researcher"
+role = "PhD Student"
 order = 101
-summary = "PhD thesis in AI (SISSA). Current position to be confirmed."
+thesis_context = "PhD thesis in AI (SISSA)"
 +++

@@ -19,10 +19,11 @@
 </div>
 </section>
 
-<section class="join-contact">
+<section id="contact" class="join-contact">
 <p class="eyebrow">Before you write</p>
 <h2>Tell us what you want to work on.</h2>
 <p>Introduce your background, the questions that interest you and why the laboratory may be a good fit. Include a CV and relevant links.</p>
+<p>University of Trieste, Via Economo 12/3, 34123 Trieste, Italy · <a href="mailto:gcaravagna@units.it">gcaravagna@units.it</a></p>
 <button class="join-apply-button" type="button" data-join-topic=""><i class="bi bi-person-plus"></i> Apply to join</button>
 </section>
 

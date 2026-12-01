@@ -3,70 +3,45 @@ project:
   output-dir: _site
   render:
     - "*.qmd"
-  pre-render:
-    - python3 scripts/build_projects_page.py
-    - python3 scripts/build_home_news.py
-    - python3 scripts/build_talks_page.py
-    - python3 scripts/build_join_opportunities.py
-    - python3 scripts/build_team_page.py
-    - python3 scripts/build_software_catalog.py
-    - python3 scripts/build_publications_catalog.py
-    - python3 scripts/build_featured_research_page.py
   resources:
-    - content/images/**
-    - assets/software-catalog.json
-    - assets/software-build.json
-    - assets/scholar-publications.json
+    - assets/**
     - content/team/images/**
+  pre-render:
+    - python3 scripts/build_home_news.py
+    - python3 scripts/build_join_opportunities.py
+    - python3 scripts/build_funded_projects.py
+    - python3 scripts/build_publications.py
+    - python3 scripts/build_software.py
+    - python3 scripts/build_team_page.py
 
 website:
-  title: "Caravagna Lab"
-  site-url: "https://caravagnalab.github.io"
-  description: "Cancer Data Science Laboratory at the University of Trieste"
-  favicon: assets/favicon.svg
+  title: "Cancer Data Science Lab"
+  search: false
   navbar:
-    logo: assets/mark.svg
-    title: "CARAVAGNA LAB"
-    left:
-      - text: Research
-        menu:
-          - href: research.qmd
-            text: Overview
-          - href: projects.qmd
-            text: Projects
-      - text: Outputs
-        menu:
-          - href: publications.qmd
-            text: Publications
-          - href: software.qmd
-            text: Software
-      - href: talks.qmd
-        text: Talks & Outreach
-      - href: people.qmd
-        text: Team
+    background: light
+    pinned: true
+    title: >-
+      <span class="lab-brand"><img class="lab-brand-mark" src="/assets/lab-mark.svg" width="58" height="44" alt=""><span class="lab-brand-text"><span class="lab-brand-name">Cancer Data Science Lab</span><span class="lab-brand-pi">PI · Giulio Caravagna</span></span></span>
     right:
-      - href: join.qmd
-        text: Join us
-      - icon: github
-        href: https://github.com/caravagnalab
-        aria-label: Caravagna Lab on GitHub
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - papers.qmd
+      - software.qmd
+      - people.qmd
+      - outreach.qmd
+      - join.qmd
   page-footer:
-    left: |
-      **Cancer Data Science Laboratory**<br>Computational oncology · Cancer evolution · Machine learning
-    center: |
-      Department of Mathematics, Informatics and Geosciences<br>Via D. Economo 12/3 · 34123 Trieste · Italy
+    left: "Cancer Data Science Lab · University of Trieste, Italy"
     right: |
-      [![](content/images/units-logo-footer.svg){.footer-units-logo fig-alt="University of Trieste"}](https://www.units.it/)
-  search: true
-  open-graph: true
-  twitter-card: true
+      [Talks & Outreach](outreach.qmd) · [Contact & Visit](join.qmd#contact)
 
 format:
   html:
-    theme: lux
+    theme: default
     css: styles.css
     toc: false
-    smooth-scroll: true
-    include-in-header:
-      text: |
-        <meta name="theme-color" content="#15231d">
+    anchor-sections: false
+    page-layout: full
+    title-block-banner: false

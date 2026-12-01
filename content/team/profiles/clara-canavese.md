@@ -3,5 +3,6 @@ name = "Clara Canavese"
 category = "alumni"
 role = "Student"
 order = 112
-summary = "MSc thesis in Complex Systems (Unito). Then, PhD researcher at SISSA and Human Technopole."
+thesis_context = "MSc thesis in Complex Systems (Unito)"
+next_position = "PhD Student, SISSA / Human Technopole"
 +++

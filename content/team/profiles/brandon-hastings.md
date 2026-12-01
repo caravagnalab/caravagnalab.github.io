@@ -1,7 +1,7 @@
 +++
 name = "Brandon Hastings"
 category = "alumni"
-role = "Research associate"
+role = "Postdoc"
 order = 106
-summary = "Then, PhD researcher at the University of Nottingham."
+next_position = "PhD Student, University of Nottingham"
 +++

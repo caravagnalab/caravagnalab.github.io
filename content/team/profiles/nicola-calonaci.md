@@ -1,6 +1,8 @@
 +++
 name = "Nicola Calonaci"
-category = "postdoctoral"
+category = "alumni"
+role = "Postdoc"
+next_position = "Postdoctoral Scholar, Stanford University"
 order = 10
 photo = "content/team/images/nicola-calonaci.jpg"
 email = "nicola.calonaci@units.it"

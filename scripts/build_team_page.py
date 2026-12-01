@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build people.qmd from one Markdown record per active lab member."""
+"""Build the People directory from the lab profiles."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PEOPLE_DIR = ROOT / "content" / "team" / "profiles"
-OUTPUT = ROOT / "people.qmd"
+OUTPUT = ROOT / "includes" / "people-directory.md"
 
 
 def start_year(person: dict) -> int:
@@ -90,8 +90,6 @@ def markdown_fragment(text: str) -> str:
 
 
 def card(person: dict) -> str:
-    featured = " team-card-pi" if person.get("featured") else ""
-    text_only = " team-card-text" if not person.get("photo") else ""
     links = []
     if person.get("email"):
         links.append(
@@ -119,8 +117,8 @@ def card(person: dict) -> str:
             f"<li>{inline_md(interest)}</li>" for interest in interests
         ) + "</ul>"
         details.append(
-            '<details class="team-background"><summary>Research interests</summary>'
-            f'<div class="team-background-content">{interests_html}</div></details>'
+            '<section class="people-profile-section"><h3>Research interests</h3>'
+            f'<div class="team-background-content">{interests_html}</div></section>'
         )
     for field, label in (("positions", "Positions"), ("training", "Training")):
         entries = person.get(field, [])
@@ -129,96 +127,122 @@ def card(person: dict) -> str:
                 f"<li>{inline_md(entry)}</li>" for entry in entries
             ) + "</ul>"
             details.append(
-                f'<details class="team-background"><summary>{label}</summary>'
-                f'<div class="team-background-content">{entries_html}</div></details>'
+                f'<section class="people-profile-section"><h3>{label}</h3>'
+                f'<div class="team-background-content">{entries_html}</div></section>'
             )
     if person["background"] and person["category"] not in {"visiting", "alumni"}:
         details.append(
-            '<details class="team-background"><summary>Background</summary>'
+            '<section class="people-profile-section"><h3>Background</h3>'
             f'<div class="team-background-content">{markdown_fragment(person["background"])}</div>'
-            "</details>"
+            "</section>"
         )
-    photo = (
-        f'<img src="{html.escape(person["photo"])}" alt="{html.escape(person["name"])}">'
-        if person.get("photo")
-        else f'<div class="team-photo-placeholder" aria-hidden="true">'
-        f'{"".join(part[0] for part in person["name"].split()[:2])}</div>'
+    name = html.escape(person["name"])
+    portrait = (
+        f'<img src="{html.escape(person["photo"])}" alt="" loading="lazy">'
+        if person.get("photo") else '<i class="bi bi-person-fill people-avatar" aria-hidden="true"></i>'
     )
-    summary = (
-        f'<p>{html.escape(person["summary"])}</p>'
-        if person["category"] in {"visiting", "alumni"}
-        else ""
-    )
-    role = (
-        f'<span>{html.escape(person["role"])}</span>'
-        if person.get("role")
-        else ""
-    )
+    role = html.escape(person.get("role", ""))
+    lead_class = " people-profile-lead" if person["category"] == "leadership" else ""
+    summary = f'<p>{html.escape(person["summary"])}</p>' if person.get("summary") else ""
     return (
-        f'<article class="team-card{featured}{text_only}" data-profile="{html.escape(person["source"])}">'
-        f"{photo}"
-        "<div>"
-        f"{role}"
-        f'<h3>{html.escape(person["name"])}</h3>'
-        f"{summary}"
-        f'{links_html}{"".join(details)}'
-        "</div></article>"
+        f'<li class="people-profile{lead_class}">'
+        '<button type="button" class="people-trigger" aria-haspopup="dialog">'
+        f'<span class="people-portrait">{portrait}</span><span>{name}</span></button>'
+        f'<template><div class="people-profile-layout">'
+        f'<div class="people-profile-sidebar"><span class="people-portrait">{portrait}</span>{links_html}</div>'
+        f'<div class="people-profile-main"><h2 id="people-dialog-name">{name}</h2>'
+        f'<p class="people-role">{role}</p>{summary}{"".join(details)}</div></div></template></li>'
+    )
+
+
+def alumni_entry(person: dict, show_period: bool) -> str:
+    name = html.escape(person["name"])
+    role = html.escape(person["role"])
+    context = person.get("thesis_context", "")
+    thesis = ""
+    thesis_label = html.escape(context.split(" thesis", 1)[0] + " thesis") if context else "Thesis"
+    if person.get("thesis_url"):
+        url = html.escape(person["thesis_url"])
+        title = html.escape(person.get("thesis_title", ""))
+        thesis = (
+            f'<a class="alumni-thesis" href="{url}" title="{title}" '
+            f'aria-label="{thesis_label} by {name}"><i class="bi bi-mortarboard" '
+            f'aria-hidden="true"></i> {thesis_label}</a>'
+        )
+    elif context:
+        thesis = (
+            f'<span class="alumni-thesis alumni-thesis-pending" title="Link pending">'
+            f'<i class="bi bi-mortarboard" aria-hidden="true"></i> {thesis_label}'
+            '<span class="visually-hidden"> (link pending)</span></span>'
+        )
+    position = html.escape(person.get("next_position") or "TBD")
+    period = html.escape(str(person.get("period") or "—"))
+    period_cell = f'<td class="people-period">{period}</td>' if show_period else ""
+    return (
+        f'<tr><th scope="row">{name}</th><td>{role}</td><td class="alumni-thesis-cell">{thesis}</td>'
+        f'{period_cell}<td class="alumni-next">{position}</td></tr>'
+    )
+
+
+def visiting_entry(person: dict) -> str:
+    name = html.escape(person["name"])
+    period = html.escape(str(person.get("period") or person.get("role") or "—"))
+    affiliation = html.escape(person.get("home_affiliation") or person.get("summary") or "—")
+    return (
+        f'<tr><th scope="row">{name}</th><td class="people-period">{period}</td>'
+        f'<td>{affiliation}</td></tr>'
+    )
+
+
+def history_table(category: str, title: str, members: list[dict]) -> str:
+    if category == "alumni":
+        show_period = any(person.get("period") for person in members)
+        labels = ["Name", "Role", '<span class="visually-hidden">Thesis</span>']
+        if show_period:
+            labels.append("Years in the lab")
+        labels.append("Next Position")
+        rows = "".join(alumni_entry(person, show_period) for person in members)
+    else:
+        labels = ["Name", "Visit", "Home group and institution"]
+        rows = "".join(visiting_entry(person) for person in members)
+    title = html.escape(title)
+    headings = "".join(f'<th scope="col">{label}</th>' for label in labels)
+    return (
+        f'<div class="people-history-scroll" role="region" aria-label="{title}" tabindex="0">'
+        f'<table class="people-history-table" aria-label="{title}"><thead><tr>{headings}</tr></thead>'
+        f'<tbody>{rows}</tbody></table></div>'
     )
 
 
 def main() -> None:
     page = read_record(ROOT / "content" / "team" / "page.md")
-    records = sorted(
-        (read_record(path) for path in PEOPLE_DIR.glob("*.md")),
-        key=lambda item: (item["order"], item["name"]),
-    )
-    page_header = page["background"].replace("[[hero_image]]", page["hero_image"])
-    parts = [
-        f"""---
-title: "{page["page_title"]}"
-description: "{page["page_description"]}"
-page-layout: full
-title-block-banner: false
----
-
-<!-- Generated by scripts/build_team_page.py. Edit content/team/. -->
-::: {{.team-page}}
-{page_header}
-"""
-    ]
+    records = [read_record(path) for path in PEOPLE_DIR.glob("*.md")]
+    parts = ["```{=html}", '<div class="people-directory">']
     for section in page["sections"]:
-        key = section["category"]
-        eyebrow = section["eyebrow"]
-        title = section["title"]
-        tinted = section.get("tinted", False)
         members = sorted(
-            (person for person in records if person["category"] == key),
+            (person for person in records if person["category"] == section["category"]),
             key=section_sort_key,
         )
         if not members:
             continue
-        section_class = "team-section team-section-tinted" if tinted else "team-section"
-        if key == "leadership":
-            grid_class = "team-grid team-grid-featured"
-        elif key in {"visiting", "alumni"}:
-            grid_class = "team-grid team-grid-compact"
+        category = section["category"]
+        title = section["title"]
+        history = category in {"alumni", "visiting"}
+        group_class = f"people-group people-history people-{category}" if history else "people-group"
+        parts.append(f'<section class="{group_class}"><h2>{html.escape(title)}</h2>')
+        if history:
+            parts.append(history_table(category, title, members))
         else:
-            grid_class = "team-grid"
-        parts.append(
-            f'<section class="{section_class}">'
-            f'<div class="team-section-title"><p class="eyebrow">{eyebrow}</p>'
-            f"<h2>{title}</h2></div>"
-            f'<div class="{grid_class}">'
-            + "\n".join(card(person) for person in members)
-            + "</div></section>"
-        )
-    parts.append(":::")
-    OUTPUT.write_text("\n\n".join(parts) + "\n", encoding="utf-8")
-    missing = [person["name"] for person in records if not person.get("email")]
-    print(
-        f"Team page: {len(records)} profiles · "
-        f"{len(records) - len(missing)} emails · {len(missing)} email placeholders"
-    )
+            parts.extend(('<ul class="people-grid">', *(card(person) for person in members), '</ul>'))
+        parts.append("</section>")
+    parts.extend((
+        '</div><dialog class="people-dialog" aria-labelledby="people-dialog-name">',
+        '<form method="dialog"><button class="people-close" aria-label="Close profile" autofocus>×</button></form>',
+        '<div class="people-dialog-content"></div></dialog>',
+        "```",
+    ))
+    OUTPUT.write_text("\n".join(parts) + "\n", encoding="utf-8")
+    print(f"People directory: {len(records)} profiles")
 
 
 if __name__ == "__main__":

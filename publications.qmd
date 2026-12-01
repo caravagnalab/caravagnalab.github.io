@@ -1,9 +1,0 @@
----
-title: "Publications"
-description: "Publications from the Caravagna Lab"
-page-layout: full
-title-block-banner: false
----
-
-<!-- Technical wrapper. Edit content/outputs/publications/page.md. -->
-{{< include content/outputs/publications/page.md >}}

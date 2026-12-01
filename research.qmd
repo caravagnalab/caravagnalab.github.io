@@ -1,9 +1,19 @@
 ---
+aliases: [projects.html]
 title: "Research"
-description: "The research programme of the Caravagna Lab"
-page-layout: full
-title-block-banner: false
 ---
 
-<!-- Technical wrapper. Edit content/research/overview/page.md. -->
-{{< include content/research/overview/page.md >}}
+We develop computational methods to study how tumours evolve and respond to treatment. Our funded projects combine statistical modelling and machine learning with molecular profiling and clinical data.
+
+## Funded projects
+
+:::::::: {#projects .funded-projects}
+<p class="grant-expand-hint">Click to expand project details</p>
+
+{{< include includes/funded-projects.md >}}
+
+::::::::
+
+<script src="assets/project-timeline.js" defer></script>
+<script src="assets/project-map-boundaries.js" defer></script>
+<script src="assets/project-map.js" defer></script>

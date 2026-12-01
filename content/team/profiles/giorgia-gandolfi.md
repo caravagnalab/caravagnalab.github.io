@@ -1,9 +1,9 @@
 +++
 name = "Giorgia Gandolfi"
-category = "phd"
-role = "ADSAI · 2024–27"
-order = 24
-photo = "content/team/images/giorgia-gandolfi.jpg"
+category = "postdoctoral"
+role = "Postdoctoral researcher"
+order = 14
+photo = "content/team/images/whiteboard/giorgia-gandolfi.webp"
 email = "giorgia.gandolfi@phd.units.it"
 research_interests = ["Cancer bioinformatics", "Machine learning for tumour profiling", "High-throughput sequencing"]
 +++

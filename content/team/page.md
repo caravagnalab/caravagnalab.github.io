@@ -7,8 +7,8 @@ sections = [
   { category = "postdoctoral", eyebrow = "Scientists", title = "Postdoctoral researchers", tinted = true },
   { category = "phd", eyebrow = "Researchers in training", title = "PhD researchers", tinted = false },
   { category = "student", eyebrow = "Students", title = "MSc and BSc researchers", tinted = true },
-  { category = "visiting", eyebrow = "Visitors", title = "Visiting PhD researchers", tinted = false },
-  { category = "alumni", eyebrow = "Where they are now", title = "Alumni", tinted = true }
+  { category = "alumni", eyebrow = "Where they are now", title = "Alumni", tinted = true },
+  { category = "visiting", eyebrow = "Visitors", title = "Visiting PhD researchers", tinted = false }
 ]
 +++
 ::: {.hero .team-hero style="--hero-image: url('[[hero_image]]');"}

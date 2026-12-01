@@ -1,0 +1,7 @@
+---
+aliases: [talks.html]
+title: "Talks & Outreach"
+body-classes: outreach-page
+---
+
+{{< include content/outreach/talks-and-outreach.md >}}

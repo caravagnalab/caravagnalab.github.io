@@ -3,7 +3,7 @@ name = "Virginia Gazziero"
 category = "phd"
 role = "ADSAI · 2024–27"
 order = 25
-photo = "content/team/images/virginia-gazziero.jpg"
+photo = "content/team/images/whiteboard/virginia-gazziero.webp"
 email = "virginia.gazziero@phd.units.it"
 research_interests = ["Functional genomics", "Cancer immunology", "Machine learning for molecular data"]
 +++

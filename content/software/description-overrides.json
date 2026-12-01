@@ -1,0 +1,7 @@
+{
+  "tumourevo": {
+    "url": "https://github.com/caravagnalab/tumourevo#readme",
+    "label": "README",
+    "description": "A Nextflow pipeline for analysing tumour clonal evolution from whole-genome sequencing data."
+  }
+}

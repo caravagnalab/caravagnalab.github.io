@@ -1,7 +1,7 @@
 +++
 name = "Carmen Oroperv"
 category = "visiting"
-role = "2024"
+period = "2024"
 order = 81
-summary = "Søren Besenbacher’s group · Aarhus University."
+home_affiliation = "Søren Besenbacher’s group · Aarhus University."
 +++
