@@ -57,11 +57,11 @@ Activities for schools, universities, science festivals and general audiences.
 ::: {.index-row .outreach-entry}
 Podcast · Omnis Cultura: il podcast della conoscenza
 
-### [Giulio Caravagna | Oncologia computazionale](https://www.youtube.com/watch?v=kZv5_pJO3DY&t=2649s)
+### [Giulio Caravagna | Oncologia computazionale](https://www.youtube.com/watch?v=kZv5_pJO3DY)
 
 Giulio Caravagna discusses computational oncology.
 
-[![](https://i.ytimg.com/vi/kZv5_pJO3DY/hqdefault.jpg){loading="lazy" .outreach-thumbnail} Watch from 44:09](https://www.youtube.com/watch?v=kZv5_pJO3DY&t=2649s){.outreach-video-link}
+[![](https://i.ytimg.com/vi/kZv5_pJO3DY/hqdefault.jpg){loading="lazy" .outreach-thumbnail} Watch podcast](https://www.youtube.com/watch?v=kZv5_pJO3DY){.outreach-video-link}
 :::
 
 ::: {.index-row .outreach-entry}
