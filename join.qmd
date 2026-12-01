@@ -1,9 +1,31 @@
 ---
 title: "Join us"
-description: "Research opportunities at the Cancer Data Science Laboratory"
-page-layout: full
-title-block-banner: false
 ---
 
-<!-- Technical wrapper. Edit content/join/page.md. -->
-{{< include content/join/page.md >}}
+::: {.lede}
+Placeholder for open positions, doctoral calls and thesis opportunities.
+:::
+
+::: {.directory}
+## Opportunities
+
+::: {.index-row}
+[Role · Deadline]{.record-type}
+
+### Position or doctoral call placeholder
+
+Eligibility, research topic, funding details and application instructions.
+:::
+
+::: {.index-row}
+[Student projects]{.record-type}
+
+### Thesis or internship placeholder
+
+Scope, expected background and whom to contact.
+:::
+
+## Contact and visit {#contact}
+
+Laboratory email, department, postal address and visiting instructions.
+:::

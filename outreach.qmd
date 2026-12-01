@@ -1,0 +1,27 @@
+---
+title: "Talks & Outreach"
+---
+
+::: {.lede}
+Placeholder for seminars, teaching, public events and recorded talks.
+:::
+
+::: {.directory}
+## Selected activities
+
+::: {.index-row}
+[Date · Venue]{.record-type}
+
+### Seminar title placeholder
+
+Speaker, host institution and recording or slides.
+:::
+
+::: {.index-row}
+[Date · Audience]{.record-type}
+
+### Outreach event placeholder
+
+Event description, programme and materials.
+:::
+:::

@@ -1,9 +1,13 @@
 ---
 title: "Software"
-description: "Live open-source software from the Caravagna Lab"
-page-layout: full
-title-block-banner: false
 ---
 
-<!-- Technical wrapper. Edit content/outputs/software/page.md. -->
-{{< include content/outputs/software/page.md >}}
+::: {.software-intro}
+Open-source research software for cancer genomics, evolutionary analysis and statistical inference.
+
+[Browse the lab on GitHub](https://github.com/caravagnalab)
+:::
+
+{{< include includes/software.md >}}
+
+<script src="assets/software-catalogue.js" defer></script>

@@ -1,0 +1,116 @@
+{
+  "revolver": {
+    "url": "https://caravagnalab.github.io/revolver/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/revolver/master/DESCRIPTION",
+    "description": "Implements the statistical framework described in Caravagna et al. (2018) <doi:10.1038/s41592-018-0108-x> for inferring repeated evolutionary trajectories of cancer from multi-region tumour sequencing data. Given a cohort of patients with phylogenetic trees, the package fits a probabilistic model of repeated evolution, clusters patients by shared trajectories, and provides tools for visualisation and jackknife-based stability assessment."
+  },
+  "mobster": {
+    "url": "https://caravagnalab.github.io/mobster/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/mobster/master/DESCRIPTION",
+    "description": "MOBSTER is a package that implements a statistical model for tumour subclonal deconvolution which combines Dirichlet mixtures with distributions predicted by theoretical population genetics. The model implemented is a parametric (finite) mixture with multiple Beta components, and one Pareto power law tail. Beta components capture mutations that rise up in frequency by positive selection, and the Pareto tail models alleles resulting from neutral, intra-clone, evolutionary dynamics."
+  },
+  "CNAqc": {
+    "url": "https://caravagnalab.github.io/CNAqc/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/CNAqc/master/DESCRIPTION",
+    "description": "CNAqc assesses allele-specific copy-number calls, somatic mutations and tumour purity estimates from bulk cancer sequencing data. It compares observed somatic variant allele frequencies with the peaks expected under clonal and subclonal copy-number models. The package provides quality scores and diagnostic plots, and estimates cancer cell fractions for individual mutations together with their uncertainty."
+  },
+  "devil": {
+    "url": "https://caravagnalab.github.io/devil/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/devil/main/DESCRIPTION",
+    "description": "devil identifies differentially expressed genes in single-cell and single-nucleus RNA sequencing studies. It fits cell-level generalised linear models with cluster-robust covariance estimates to account for dependencies in multi-patient, multi-sample and repeated-measures designs. Variational inference and optional GPU acceleration support analyses at atlas scale, where both the number of cells and the computational cost can be substantial."
+  },
+  "rcongas": {
+    "url": "https://caravagnalab.github.io/rcongas/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/rcongas/master/DESCRIPTION",
+    "description": "Rcongas provides an R interface to CONGAS+, a probabilistic model for inferring copy-number alterations and tumour subclones from single-cell RNA or ATAC sequencing data. The model can also incorporate bulk DNA sequencing information. The package provides functions to prepare single- cell data, fit the model and visualise inferred copy-number profiles and cell assignments in R."
+  },
+  "BMix": {
+    "url": "https://caravagnalab.github.io/BMix/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/BMix/master/DESCRIPTION",
+    "description": "BMix provides univariate Binomial and Beta-Binomial mixture models. BMix fits mixtures by maximum likelihood via the Expectation Maximization algorithm. Model selection for the number of mixture components is by the Integrated Classification Likelihood, an extension of the Bayesian Information Criterion that accounts for the entropy of the latent variables."
+  },
+  "ctree": {
+    "url": "https://caravagnalab.github.io/ctree/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/ctree/master/DESCRIPTION",
+    "description": "ctree reconstructs tumour clone trees from clusters of cancer cell fractions estimated by subclonal deconvolution of bulk sequencing data. It uses measurements from one or more biopsies to identify plausible ancestry relationships among tumour clones. The package provides routines to generate, visualise and summarise clone trees for studies of tumour evolution."
+  },
+  "TINC": {
+    "url": "https://caravagnalab.github.io/TINC/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/TINC/master/DESCRIPTION",
+    "description": "TINC estimates tumour-in-normal contamination and tumour purity from bulk sequencing of paired tumour and normal samples. It uses somatic variant read counts to quantify the tumour signal in each sample. These estimates help flag cases in which tumour DNA in the matched normal may cause genuine somatic mutations to be filtered out during variant calling."
+  },
+  "INCOMMON": {
+    "url": "https://caravagnalab.github.io/INCOMMON/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/INCOMMON/main/DESCRIPTION",
+    "description": "Implements the statistical framework described in Calonaci et al. (2026) <doi:10.1038/s41588-026-02666-z> to infer mutation copy number and multiplicity directly from tumour-only clinical targeted sequencing data, without requiring matched normal samples. This information is used to derive gene mutant dosage, an emergent property of the interplay between somatic mutations and copy-number alterations that is overlooked by standard binary mutant/wild-type models. The package provides functions to stratify patients by mutant dosage of oncogenes and tumour suppressor genes, and to identify biomarkers of prognosis and metastatic tropism."
+  },
+  "biPOD": {
+    "url": "https://caravagnalab.github.io/biPOD/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/biPOD/main/DESCRIPTION",
+    "description": "biPOD estimates how cell populations grow and decline from longitudinal measurements of population size. It infers growth rates across time intervals and can identify when those rates change. Models for mixtures of treatment-sensitive and resistant cells estimate their separate dynamics, helping characterise changes in population composition between treatment and relapse."
+  },
+  "bascule": {
+    "url": "https://caravagnalab.github.io/bascule/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/bascule/main/DESCRIPTION",
+    "description": "BASCULE estimates known and de novo mutational signatures from cancer cohorts across multiple mutation types. It uses Bayesian non-negative matrix factorisation to fit exposures to signatures in a reference catalogue and identify additional signatures supported by the data. The model also groups samples by their joint exposure patterns across mutation types."
+  },
+  "lineaGT": {
+    "url": "https://caravagnalab.github.io/lineaGT/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/lineaGT/main/DESCRIPTION",
+    "description": "lineaGT reconstructs cell lineages after gene therapy from longitudinal measurements of vector integration sites and somatic mutations. It groups integration sites to identify populations descended from the same haematopoietic stem cell and uses somatic mutations to resolve subpopulations within those clones. The R package exposes the inference routines in pyLineaGT and provides functions for data handling and visualisation."
+  },
+  "easypar": {
+    "url": "https://caravagnalab.github.io/easypar/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/easypar/master/DESCRIPTION",
+    "description": "easypar runs repeated calls to an R function in parallel across a collection of inputs. It supports local execution with the foreach and doParallel backends and can generate array jobs for cluster execution. This lets users run the same analysis function across many samples or parameter settings using a local machine or a computing cluster."
+  },
+  "mtree": {
+    "url": "https://caravagnalab.github.io/mtree/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/mtree/master/DESCRIPTION",
+    "description": "mtree reconstructs tumour mutation trees from binary profiles that record which somatic alterations are present across sampled regions. The model can use point mutations, copy-number alterations or other binary features, including those derived from targeted sequencing panels. The package provides functions to generate, visualise and summarise trees for studies of the order of somatic events."
+  },
+  "tickTack": {
+    "url": "https://caravagnalab.github.io/tickTack/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/tickTack/main/DESCRIPTION",
+    "description": "tickTack estimates the timing of simple copy-number alterations during tumour evolution. It uses the mutational signal in affected segments to time individual events and provides a hierarchical analysis to group segments that may have undergone copy-number change together. The package also provides simulation routines for exploring timing estimates across different event configurations."
+  },
+  "ProCESS": {
+    "url": "https://caravagnalab.github.io/ProCESS/latest/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/ProCESS/main/DESCRIPTION",
+    "description": "ProCESS simulates tumour evolution in space through an R interface to the CLONES simulator. It models the growth of distinct mutant populations, epigenetic state changes and driver mutations introduced at specified times. Users can sample the simulated tissue, generate sequencing data and visualise the resulting spatial and clonal patterns."
+  },
+  "VIBER": {
+    "url": "https://caravagnalab.github.io/VIBER/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/VIBER/master/DESCRIPTION",
+    "description": "Implements the variational Bayesian framework described in Caravagna et al. (2020) <doi:10.1038/s41588-020-0675-5> to fit multi-variate Binomial mixture models. The statistical model is semi-parametric and fitted by a variational mean-field approximation to the model posterior. Mixture components are Binomial distributions that can model multi-dimensional count data, for instance sequencing read counts in cancer genomics. The package provides functions to fit and visualise clustering results."
+  },
+  "tumourevo": {
+    "url": "https://github.com/caravagnalab/tumourevo#readme",
+    "source": "editorial",
+    "label": "README",
+    "description": "A Nextflow pipeline for analysing tumour clonal evolution from whole-genome sequencing data."
+  },
+  "PEPI": {
+    "url": "https://caravagnalab.github.io/PEPI/",
+    "source": "package-description",
+    "source_url": "https://raw.githubusercontent.com/caravagnalab/PEPI/main/DESCRIPTION",
+    "description": "PEPI models epigenetic dynamics using genomic data and cell counts from populations sorted by epigenetic state. For sequencing data, it uses a latent branching process to relate somatic variant allele frequencies to cell ancestry and epigenetic state. For longitudinal cell counts, it estimates population growth and switching dynamics between epigenetic states."
+  }
+}

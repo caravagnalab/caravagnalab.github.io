@@ -1,9 +1,19 @@
 ---
 title: "Research"
-description: "The research programme of the Caravagna Lab"
-page-layout: full
-title-block-banner: false
 ---
 
-<!-- Technical wrapper. Edit content/research/overview/page.md. -->
-{{< include content/research/overview/page.md >}}
+::: {.research-overview}
+We develop machine learning methods, statistical models and open-source tools to study how tumours evolve and respond to treatment. Working with molecular biologists and clinicians, we connect study design and sequencing with computational analysis and biological validation. We use longitudinal, single-cell and other genomic data to reconstruct tumour populations and understand how genetic changes and cell behaviour shape treatment resistance.
+:::
+
+:::::::: {.funded-projects}
+## Funded projects {#projects}
+
+
+{{< include includes/funded-projects.md >}}
+
+::::::::
+
+<script src="assets/project-timeline.js" defer></script>
+<script src="assets/project-map-boundaries.js" defer></script>
+<script src="assets/project-map.js" defer></script>
