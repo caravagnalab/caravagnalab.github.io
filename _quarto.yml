@@ -19,6 +19,8 @@ website:
     title: >-
       <span class="lab-brand"><img class="lab-brand-mark" src="/assets/lab-mark.svg" width="58" height="44" alt=""><span class="lab-brand-text"><span class="lab-brand-name">Cancer Data Science Lab</span><span class="lab-brand-pi">PI · Giulio Caravagna</span></span></span>
     right:
+      - href: index.qmd
+        text: Home
       - research.qmd
       - papers.qmd
       - software.qmd
