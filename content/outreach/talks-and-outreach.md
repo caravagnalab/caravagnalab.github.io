@@ -1,20 +1,8 @@
 ::: {.lede .outreach-intro}
 Scientific lectures, educational activities and public conversations about cancer data science, tumour evolution and artificial intelligence.
 
-[Invite us to speak](mailto:gcaravagna@units.it?subject=Invitation%20to%20speak%20%E2%80%94%20Caravagna%20Lab)
+[<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg> Invite us to speak](mailto:gcaravagna@units.it?subject=Invitation%20to%20speak%20%E2%80%94%20Caravagna%20Lab){.outreach-invite}
 :::
-
-:::: {.outreach-video .outreach-feature}
-::: {.outreach-media}
-[![](https://i.ytimg.com/vi/kZv5_pJO3DY/hqdefault.jpg){loading="eager" .outreach-thumbnail} <span class="outreach-play" aria-hidden="true"></span>](https://www.youtube.com/watch?v=kZv5_pJO3DY){.outreach-video-link aria-label="Watch podcast: Giulio Caravagna | Oncologia computazionale"}
-:::
-
-::: {.outreach-copy}
-## Giulio Caravagna | Oncologia computazionale
-
-[Podcast · Omnis Cultura: il podcast della conoscenza]{.outreach-meta}
-:::
-::::
 
 ## Scientific presentations
 
@@ -79,6 +67,18 @@ An introduction for data scientists to evolutionary inference from bulk and sing
 ## Public engagement
 
 Activities for schools, universities, science festivals and general audiences.
+
+:::: {.outreach-video}
+::: {.outreach-media}
+[![](https://i.ytimg.com/vi/kZv5_pJO3DY/hqdefault.jpg){loading="lazy" .outreach-thumbnail} <span class="outreach-play" aria-hidden="true"></span>](https://www.youtube.com/watch?v=kZv5_pJO3DY){.outreach-video-link aria-label="Watch podcast: Giulio Caravagna | Oncologia computazionale"}
+:::
+
+::: {.outreach-copy}
+### Giulio Caravagna | Oncologia computazionale
+
+[Podcast · Omnis Cultura: il podcast della conoscenza]{.outreach-meta}
+:::
+::::
 
 :::: {.outreach-video}
 ::: {.outreach-media}
