@@ -745,8 +745,9 @@ body:not(.home) #title-block-header {
 .outreach-page main > section > h2 + p { color: var(--muted); margin-bottom: 20px; }
 .outreach-video {
   display: grid;
-  grid-template-columns: minmax(0, .88fr) minmax(0, 1fr);
-  gap: clamp(18px, 4vw, 48px);
+  --outreach-gap: clamp(18px, 4vw, 48px);
+  grid-template-columns: minmax(0, calc((100% - var(--outreach-gap)) * .37447)) minmax(0, 1fr);
+  gap: var(--outreach-gap);
   align-items: center;
   max-width: 1030px;
   border-top: 1px solid var(--rule);
@@ -779,4 +780,5 @@ body:not(.home) #title-block-header {
 .outreach-video-link:hover .outreach-play, .outreach-video-link:focus-visible .outreach-play { background: var(--purple); }
 @media (max-width: 650px) {
   .outreach-video { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .outreach-media { width: 80%; }
 }
