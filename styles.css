@@ -27,6 +27,15 @@ h2 { font-size: clamp(1.55rem,2.4vw,2.1rem); line-height: 1.15; padding: 0; }
 h3 { font: 700 1.05rem/1.35 "DM Sans", system-ui, sans-serif; }
 p { max-width: 67ch; }
 .lede { color: var(--muted); font-size: 1.08rem; margin-bottom: 26px; }
+body:not(.home) #title-block-header {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 .home #quarto-content main { display: grid; grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr); column-gap: clamp(24px, 5vw, 65px); align-items: start; padding-top: 36px; }
 .home #title-block-header { grid-column: 1; grid-row: 1; align-self: end; z-index: 1; margin: 0; }
 .home .quarto-title-meta { display: none; }
@@ -717,17 +726,7 @@ p { max-width: 67ch; }
 .lab-brand-name { color: var(--ink); font-size: clamp(.88rem, 2.6vw, 1.05rem); font-weight: 700; }
 .lab-brand-pi { color: var(--purple); font-size: .73rem; font-weight: 600; }
 
-.outreach-page #title-block-header {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
 .outreach-intro { margin-bottom: clamp(24px, 4vw, 44px); }
-.outreach-intro p:first-child { font-size: clamp(1.13rem, 2vw, 1.4rem); line-height: 1.45; }
 .outreach-invite {
   display: inline-flex;
   align-items: center;
