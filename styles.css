@@ -716,3 +716,13 @@ p { max-width: 67ch; }
 .lab-brand-text { display: grid; gap: 3px; line-height: 1.12; }
 .lab-brand-name { color: var(--ink); font-size: clamp(.88rem, 2.6vw, 1.05rem); font-weight: 700; }
 .lab-brand-pi { color: var(--purple); font-size: .73rem; font-weight: 600; }
+
+.outreach-entry { grid-template-columns: minmax(110px, .34fr) minmax(0, 1fr); row-gap: .35rem; padding-block: .9rem; }
+.outreach-entry > :first-child { color: var(--purple); font-size: .85rem; font-weight: 600; }
+.outreach-video-link { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .55rem; }
+.outreach-thumbnail { width: 96px; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+@media (max-width: 520px) {
+  .outreach-entry { grid-template-columns: minmax(0, 1fr); }
+  .outreach-entry > :first-child { grid-row: auto; }
+  .outreach-entry > :not(:first-child) { grid-column: 1; }
+}

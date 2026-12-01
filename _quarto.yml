@@ -23,6 +23,7 @@ website:
       - papers.qmd
       - software.qmd
       - people.qmd
+      - outreach.qmd
       - join.qmd
   page-footer:
     left: "Cancer Data Science Lab · University of Trieste, Italy"
