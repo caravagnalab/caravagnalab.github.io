@@ -717,12 +717,50 @@ p { max-width: 67ch; }
 .lab-brand-name { color: var(--ink); font-size: clamp(.88rem, 2.6vw, 1.05rem); font-weight: 700; }
 .lab-brand-pi { color: var(--purple); font-size: .73rem; font-weight: 600; }
 
-.outreach-entry { grid-template-columns: minmax(110px, .34fr) minmax(0, 1fr); row-gap: .35rem; padding-block: .9rem; }
-.outreach-entry > :first-child { color: var(--purple); font-size: .85rem; font-weight: 600; }
-.outreach-video-link { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .55rem; }
-.outreach-thumbnail { width: 96px; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
-@media (max-width: 520px) {
-  .outreach-entry { grid-template-columns: minmax(0, 1fr); }
-  .outreach-entry > :first-child { grid-row: auto; }
-  .outreach-entry > :not(:first-child) { grid-column: 1; }
+.outreach-page #title-block-header {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.outreach-intro { margin-bottom: clamp(24px, 4vw, 44px); }
+.outreach-intro p:first-child { font-size: clamp(1.13rem, 2vw, 1.4rem); line-height: 1.45; }
+.outreach-intro a { font-size: .92rem; font-weight: 700; }
+.outreach-page main > section { margin-top: clamp(36px, 6vw, 64px); }
+.outreach-page main > section > h2 + p { color: var(--muted); margin-bottom: 20px; }
+.outreach-video {
+  display: grid;
+  grid-template-columns: minmax(0, .88fr) minmax(0, 1fr);
+  gap: clamp(18px, 4vw, 48px);
+  align-items: center;
+  max-width: 1030px;
+  border-top: 1px solid var(--rule);
+  padding-block: 20px;
+}
+.outreach-feature { max-width: none; padding: clamp(14px, 2.4vw, 28px); background: var(--lavender); border: 0; }
+.outreach-video h3 { font: 600 clamp(1.2rem, 2.15vw, 1.6rem)/1.2 Spectral, Georgia, serif; }
+.outreach-copy p { margin-bottom: .65rem; }
+.outreach-copy p:last-child, .outreach-media p { margin: 0; }
+.outreach-meta { color: var(--purple); font-size: .88rem; font-weight: 650; }
+.outreach-video-link { position: relative; display: block; color: white; }
+.outreach-video-link:hover { color: white; }
+.outreach-thumbnail { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--ink); }
+.outreach-play {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: white;
+  background: var(--ink);
+}
+.outreach-play::before { content: ""; width: 0; height: 0; border-block: 6px solid transparent; border-left: 9px solid currentColor; margin-left: 2px; }
+.outreach-video-link:hover .outreach-play, .outreach-video-link:focus-visible .outreach-play { background: var(--purple); }
+@media (max-width: 650px) {
+  .outreach-video { grid-template-columns: minmax(0, 1fr); gap: 12px; }
 }
