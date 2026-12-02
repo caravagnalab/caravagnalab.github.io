@@ -1,0 +1,1 @@
+Add one Markdown file per project with TOML front matter. Copy a draft as a template. Set status to open to list it, or taken or archived to hide it. Set supervisor to the filename stem of an active People profile other than the PI. The Markdown body is the public project description. Leave supervisor unset when the internal supervisor is still to be confirmed.

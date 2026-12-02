@@ -32,7 +32,7 @@ function paintItaly(pen, bounds, width, height) {
 for (const project of document.querySelectorAll('.funded-project')) {
   const slot = project.querySelector('.project-map-slot');
   const partners = [...project.querySelectorAll('.project-partner[data-city][data-lat][data-lon]')];
-  if (!partners.length) continue;
+  if (!slot) continue;
   const canvas = document.createElement('canvas');
   canvas.width = 820;
   canvas.height = 600;
@@ -42,7 +42,7 @@ for (const project of document.querySelectorAll('.funded-project')) {
   const frame = document.createElement('div');
   frame.className = 'research-map';
   frame.setAttribute('role', 'group');
-  frame.setAttribute('aria-label', 'Partner locations in northern Italy');
+  frame.setAttribute('aria-label', 'University of Trieste and partner locations in northern Italy');
   frame.append(canvas);
   paintItaly(pen, northItaly, canvas.width, canvas.height);
 
@@ -59,15 +59,25 @@ for (const project of document.querySelectorAll('.funded-project')) {
   pen.strokeRect(left, Math.max(0,top), right-left, bottom-Math.max(0,top));
   pen.restore();
 
-  for (const partner of partners) {
-    const { city: cityName, lon, lat, labelPosition } = partner.dataset;
-    const [x,y] = xy(Number(lon), Number(lat), northItaly, canvas.width, canvas.height);
+  const locations = partners.map(partner => ({
+    ...partner.dataset,
+    label: partner.getAttribute('aria-label'),
+    href: partner.href,
+  }));
+  locations.push({
+    city: 'UniTS', lon: 13.796, lat: 45.659,
+    labelPosition: 'above units-pin', label: 'University of Trieste',
+    href: 'https://www.units.it/',
+  });
+  for (const location of locations) {
+    const { city: cityName, lon, lat, labelPosition, label, href } = location;
+    const [x, y] = xy(Number(lon), Number(lat), northItaly, canvas.width, canvas.height);
     const pin = document.createElement('a');
-    pin.href = partner.href;
-    pin.setAttribute('aria-label', `${partner.getAttribute('aria-label')} · ${cityName}`);
-    pin.className = `research-map-pin ${labelPosition}`;
-    pin.style.left = `${x / canvas.width * 100}%`;
-    pin.style.top = `${y / canvas.height * 100}%`;
+    pin.href = href;
+    pin.setAttribute('aria-label', label + ' · ' + cityName);
+    pin.className = 'research-map-pin ' + (labelPosition || 'below');
+    pin.style.left = x / canvas.width * 100 + '%';
+    pin.style.top = y / canvas.height * 100 + '%';
     const city = document.createElement('span');
     city.textContent = cityName;
     pin.append(city);

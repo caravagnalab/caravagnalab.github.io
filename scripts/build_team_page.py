@@ -91,10 +91,15 @@ def markdown_fragment(text: str) -> str:
 
 def card(person: dict) -> str:
     links = []
-    if person.get("email"):
+    if person.get("pi_email"):
+        links.append(
+            '<a href="mailto:gcaravagna@units.it?subject=Caravagna%20Lab%20enquiry">'
+            '<i class="bi bi-envelope" aria-hidden="true"></i> Email</a>'
+        )
+    elif person.get("email"):
         links.append(
             f'<a href="mailto:{html.escape(person["email"])}">'
-            '<i class="bi bi-envelope"></i> Email</a>'
+            '<i class="bi bi-envelope" aria-hidden="true"></i> Email</a>'
         )
     if person.get("meeting"):
         links.append(

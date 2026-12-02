@@ -1,9 +1,5 @@
 ---
 title: "Join us"
-description: "Research opportunities at the Cancer Data Science Laboratory"
-page-layout: full
-title-block-banner: false
 ---
 
-<!-- Technical wrapper. Edit content/join/page.md. -->
 {{< include content/join/page.md >}}

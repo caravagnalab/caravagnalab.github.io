@@ -1,110 +1,72 @@
-<!-- Editorial content for join.qmd. -->
-
-::: {.join-page}
-<header class="join-heading">
-<p class="eyebrow">Join the laboratory</p>
-<h1>Work with us.</h1>
-<p>We welcome researchers and students who want to develop computational methods around real biological and clinical questions.</p>
-</header>
-
-<section class="join-opportunities">
-<div class="join-opportunities-heading">
-<p class="eyebrow">Ways to join</p>
-<h2>Choose the route that fits your stage.</h2>
-<p>Opportunities depend on active funding, doctoral calls and available supervision.</p>
-</div>
-
-<div class="join-role-grid">
-{{< include includes/join-opportunities.html >}}
-</div>
-</section>
-
-<section id="contact" class="join-contact">
-<p class="eyebrow">Before you write</p>
-<h2>Tell us what you want to work on.</h2>
-<p>Introduce your background, the questions that interest you and why the laboratory may be a good fit. Include a CV and relevant links.</p>
-<p>University of Trieste, Via Economo 12/3, 34123 Trieste, Italy · <a href="mailto:gcaravagna@units.it">gcaravagna@units.it</a></p>
-<button class="join-apply-button" type="button" data-join-topic=""><i class="bi bi-person-plus"></i> Apply to join</button>
-</section>
-
-<dialog id="join-dialog" class="join-dialog" aria-labelledby="join-dialog-title">
-<form id="join-enquiry-form" class="join-form">
-<header class="join-form-header">
-<div>
-<p class="eyebrow">Enquire about joining</p>
-<h2 id="join-dialog-title">Tell us about yourself.</h2>
-</div>
-<button class="join-dialog-close" type="button" aria-label="Close enquiry form"><i class="bi bi-x-lg"></i></button>
-</header>
-
-<div class="join-form-grid">
-<label>First name <input name="first_name" autocomplete="given-name" required></label>
-<label>Last name <input name="last_name" autocomplete="family-name" required></label>
-<label>Email <input name="email" type="email" autocomplete="email" required></label>
-<label>Current location <input name="location" autocomplete="country-name" placeholder="City, country"></label>
-<label class="join-form-wide">Current institution or employer <input name="affiliation" autocomplete="organization" required></label>
-<label>Current position
-<select name="current_position" required>
-<option value="" selected disabled>Select one</option>
-<option>Postdoctoral researcher</option>
-<option>PhD researcher</option>
-<option>MSc student</option>
-<option>BSc student</option>
-<option>Research scientist</option>
-<option>Other</option>
-</select>
-</label>
-<label>Enquiry
-<select id="join-topic" name="topic" required>
-<option value="" selected disabled>Select one</option>
-<option>Postdoctoral position</option>
-<option>Postdoctoral fellowship application</option>
-<option>PhD position</option>
-<option>MSc or BSc project</option>
-<option>Internship or research visit</option>
-<option>Other collaboration</option>
-</select>
-</label>
-<label class="join-form-wide">CV link <input name="cv_link" type="url" inputmode="url" placeholder="https://…" aria-describedby="cv-help"></label>
-<p id="cv-help" class="join-field-help join-form-wide">Share a Drive, Dropbox, institutional or personal link. If you prefer, leave this blank and attach your CV when your email client opens.</p>
-<label class="join-form-wide">Motivation
-<textarea name="motivation" rows="7" minlength="80" maxlength="2500" required placeholder="What would you like to work on, and why does the laboratory seem like a good fit?"></textarea>
-</label>
-</div>
-
-<label class="join-form-confirm">
-<input name="email_acknowledgement" type="checkbox" required>
-<span>I understand that this form creates an email draft and does not upload or store files.</span>
-</label>
-
-<footer class="join-form-footer">
-<p><i class="bi bi-shield-check"></i> Your answers remain in this browser until you open the email draft.</p>
-<button class="join-form-submit" type="submit"><i class="bi bi-envelope-arrow-up"></i> Prepare email</button>
-</footer>
-</form>
-
-<section id="join-email-ready" class="join-email-ready" hidden aria-live="polite">
-<header class="join-form-header">
-<div>
-<p class="eyebrow">Email prepared</p>
-<h2>Your enquiry is ready.</h2>
-</div>
-<button class="join-dialog-close join-result-close" type="button" aria-label="Close prepared email"><i class="bi bi-x-lg"></i></button>
-</header>
-<div class="join-email-ready-body">
-<p>The message below is addressed to <strong>gcaravagna@units.it</strong>. Open it in your email application and attach your CV if you did not provide a link.</p>
-<label>Message preview
-<textarea id="join-email-preview" rows="15" readonly></textarea>
-</label>
-<p id="join-copy-status" class="join-copy-status" role="status"></p>
-</div>
-<footer class="join-form-footer join-email-actions">
-<button id="join-edit-enquiry" class="join-secondary" type="button"><i class="bi bi-pencil"></i> Edit answers</button>
-<button id="join-copy-email" class="join-secondary" type="button"><i class="bi bi-copy"></i> Copy message</button>
-<a id="join-open-email" class="join-form-submit" href="#"><i class="bi bi-envelope-arrow-up"></i> Open email app</a>
-</footer>
-</section>
-</dialog>
+::: {.lede}
+Develop your next research project with the Cancer Data Science Lab at the University of Trieste.
 :::
 
-<script src="assets/join-form.js" defer></script>
+<div class="publication-views join-views" role="group" aria-label="Ways to join" hidden>
+<button type="button" aria-controls="host-application" data-paper-view="paper-preprints">Host your application</button>
+<button type="button" aria-controls="visiting-phd" data-paper-view="paper-highlights">Visiting PhD</button>
+<button type="button" aria-controls="thesis-projects" data-paper-view="paper-all">MSc/BSc thesis</button>
+</div>
+
+::: {#host-application .join-panel}
+Develop a competitive fellowship proposal with us at the University of Trieste. Start by checking the eligibility rules and deadline for your chosen call.
+
+To discuss hosting, send us:
+
+- **A CV with your research track record**, including publications, research experience and relevant contributions.
+- **A one-page motivation statement** explaining why you want to join our group to develop this fellowship.
+- **A brief project proposal (2–3 pages)** outlining the research question, the data you would need and how you expect to access them, the connection to our research, and the expected impact.
+- **Up to three relevant papers as PDFs**, with a short note explaining your contribution to each.
+
+Include the fellowship name and deadline in your email, and get in touch well ahead of the call deadline.
+
+### 2027 fellowship deadlines
+
+| Programme | Application deadline |
+|---|---|
+| [EMBO Postdoctoral Fellowships](https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/eligibility/) | 22 January 2027, 14:00 CET, next cutoff |
+| [HFSP Postdoctoral Fellowships](https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships), 2028 award cycle | 4 May to start the letter of intent and 11 May to submit it, both at 09:00 US Eastern time |
+| [MSCA Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027) | 8 September 2027, 17:00 CEST, provisional |
+| [AIRC Italy Post-Doc](https://www.direzionescientifica.airc.it/funding-for-research/fellowship/italy-post-doc/) | 2027 date to be announced |
+
+<a class="primary" href="mailto:gcaravagna@units.it?subject=Fellowship%20hosting%20at%20the%20Caravagna%20Lab&amp;body=Fellowship%20and%20deadline%3A%0D%0A%0D%0AAttachments%3A%20CV%2C%20one-page%20motivation%2C%202%E2%80%933%20page%20project%2C%20and%20up%20to%20three%20relevant%20papers%20with%20contribution%20notes."><i class="bi bi-envelope" aria-hidden="true"></i> Discuss fellowship hosting</a>
+
+:::
+
+::: {#visiting-phd .join-panel}
+We welcome PhD students from other institutions who want to spend part of their doctorate working with us in Trieste.
+
+To propose a visit, send us:
+
+- **A CV with your research track record.**
+- **A one-page motivation statement** explaining why you want to visit our group and what you hope to achieve during the stay.
+- **A one-page summary of your current PhD project**, highlighting your key skills, the connection to our research and the expected impact of the visit.
+- **One relevant paper as a PDF**, with a short note explaining your contribution.
+
+Include your institution, preferred dates and duration, and any mobility funding you have or plan to apply for.
+
+<a class="primary" href="mailto:gcaravagna@units.it?subject=Visiting%20PhD%20at%20the%20Caravagna%20Lab&amp;body=Institution%3A%0D%0APreferred%20dates%20and%20duration%3A%0D%0AMobility%20funding%3A%0D%0A%0D%0AAttachments%3A%20CV%2C%20one-page%20motivation%2C%20one-page%20PhD%20summary%2C%20and%20one%20relevant%20paper%20with%20a%20contribution%20note."><i class="bi bi-envelope" aria-hidden="true"></i> Propose a PhD visit</a>
+
+:::
+
+::: {#thesis-projects .join-panel}
+We accept thesis students who plan to complete **both an internship and a thesis** with the group. You can apply for an advertised project, propose your own topic, or ask us to suggest a project that fits your background.
+
+In your first email, include:
+
+- **A CV with a list of completed exams and grades.**
+- **Your project preference.** Name an advertised project and briefly explain what interests you, attach a **one-page proposal** for your own idea, or tell us you are open to a project suggested by the lab.
+- **Your remaining exams** and how much time you can dedicate to the internship and thesis.
+- **Your expected graduation date.**
+
+<a class="primary" href="mailto:gcaravagna@units.it?subject=Internship%20and%20thesis%20at%20the%20Caravagna%20Lab&amp;body=Degree%20and%20institution%3A%0D%0AProject%20preference%3A%0D%0ARemaining%20exams%20and%20availability%3A%0D%0AExpected%20graduation%20date%3A%0D%0A%0D%0AAttachments%3A%20CV%20with%20exams%20and%20grades%2C%20and%20a%20one-page%20proposal%20if%20suggesting%20your%20own%20topic."><i class="bi bi-envelope" aria-hidden="true"></i> Discuss an internship and thesis</a>
+
+## Available thesis projects
+
+{{< include /includes/thesis-projects.md >}}
+
+:::
+
+See [Contacts](contacts.qmd) for the lab address and directions.
+
+<script src="assets/join-views.js" defer></script>

@@ -1,7 +1,7 @@
 +++
 name = "Lucrezia Patruno"
 category = "alumni"
-role = "PhD Student"
+role = "PhD student"
 order = 109
 thesis_context = "PhD thesis in AI (Unimib)"
 next_position = "Postdoc, UCL"

@@ -1,7 +1,7 @@
 +++
 name = "Giovanni Santacatterina"
 category = "alumni"
-role = "PhD Student"
+role = "PhD student"
 order = 100
 thesis_context = "PhD thesis in AI (Trieste)"
 next_position = "Postdoc, St. Anna CCRI (Vienna)"

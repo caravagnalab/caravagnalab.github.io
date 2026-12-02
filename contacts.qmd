@@ -1,0 +1,6 @@
+---
+title: "Contacts"
+description: "Find and contact the Cancer Data Science Lab at the University of Trieste."
+---
+
+{{< include content/contacts/page.md >}}

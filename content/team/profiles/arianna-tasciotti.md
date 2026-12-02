@@ -1,7 +1,7 @@
 +++
 name = "Arianna Tasciotti"
 category = "alumni"
-role = "PhD Student"
+role = "PhD student"
 order = 108
 thesis_context = "PhD thesis in AI (Trieste)"
 next_position = "AI Engineer, Leonardo"

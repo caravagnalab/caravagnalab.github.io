@@ -9,4 +9,3 @@ photo = "content/team/images/whiteboard/edoardo-insaghi.webp"
 +++
 
 Co-supervised with Leonardo Egidi.
-

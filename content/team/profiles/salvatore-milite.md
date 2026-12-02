@@ -1,7 +1,7 @@
 +++
 name = "Salvatore Milite"
 category = "alumni"
-role = "PhD Student"
+role = "PhD student"
 order = 105
 thesis_context = "PhD thesis in AI (SEMM)"
 next_position = "AI Scientist, GlaxoSmithKline"

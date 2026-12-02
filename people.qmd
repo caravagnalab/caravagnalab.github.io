@@ -3,6 +3,4 @@ title: "People"
 description: "People in the Cancer Data Science Lab"
 ---
 
-{{< include includes/people-directory.md >}}
-
-<script src="assets/people-directory.js" defer></script>
+{{< include content/team/directory.md >}}
