@@ -4,10 +4,7 @@ project:
   render:
     - "*.qmd"
   resources:
-    - assets/units-research.svg
-    - assets/news-*.png
-    - assets/project-airc-bridge.webp
-    - assets/lab-mark.svg
+    - assets/**
     - content/team/images/**
   pre-render:
     - python3 scripts/build_thesis_projects.py
