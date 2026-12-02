@@ -45,6 +45,9 @@ def timeline(projects):
 
 
 def logo_link(institution, css_class):
+    if not institution.get("url"):
+        return (f'<span class="{css_class}">'
+                f'<img src="{escape(institution["logo"])}" alt="{escape(institution["name"])}"></span>')
     attributes = ""
     if all(key in institution for key in ("city", "lon", "lat")):
         fields = {"city": institution["city"], "lon": institution["lon"], "lat": institution["lat"],
@@ -58,16 +61,21 @@ def logo_link(institution, css_class):
 
 
 def panel(item):
-    partners = item.get("partners", [])
-    logos = " ".join(logo_link(partner, "project-partner") for partner in partners)
-    collaborator_section = (
-        f'<div class="project-partners"><p><strong>Collaborating institutions</strong></p><p>{logos}</p></div>'
-        if partners else ""
-    )
+    units = {"name": "University of Trieste", "logo": "assets/units-research.svg",
+             "url": "https://www.units.it/"}
+    host_logo = logo_link(units, "project-partner")
+    logos = " ".join(logo_link(partner, "project-partner") for partner in item.get("partners", []))
     grant_label = " · ".join(filter(None, (item["code"], item.get("programme"), period(item))))
     funding = escape(item["funding"])
-    if item.get("funding_url"):
-        funding = f'<a class="project-source" href="{escape(item["funding_url"])}">{funding}</a>'
+    lab_funding = item.get("lab_funding")
+    funding_share = f'<span class="project-funding-share">Lab share: {escape(lab_funding)}</span>' if lab_funding else ""
+    announcement = item.get("announcement_url")
+    source = (f'<a class="project-source" href="{escape(announcement)}">UniTS funding announcement</a>'
+              if announcement else "")
+    co_pi = item.get("co_principal_investigator")
+    co_pi_fact = (f'<div><dt>Co-Principal Investigator</dt><dd>{escape(co_pi)}</dd></div>'
+                  if co_pi else "")
+    funder = {key: item["funder"][key] for key in ("name", "logo")}
     return f"""
 ::::::: {{#{item['anchor']} .funded-project}}
 
@@ -77,15 +85,6 @@ def panel(item):
 [{grant_label}]{{.grant-label}}
 ::::
 
-::::: {{.project-map-column}}
-:::: {{.project-map-slot}}
-::::
-
-```{{=html}}
-{collaborator_section}
-```
-:::::
-
 ::::: {{.project-details-column}}
 :::: {{.project-description}}
 {item['body']}
@@ -93,12 +92,23 @@ def panel(item):
 
 ```{{=html}}
 <dl class="project-facts project-facts-grid">
-<div><dt>Funding</dt><dd>{funding}</dd></div>
+<div><dt>Funding</dt><dd>{funding}{funding_share}</dd>{source}</div>
 <div><dt>Principal Investigator</dt><dd>{escape(item["principal_investigator"])}</dd></div>
-<div><dt>Funder</dt><dd>{logo_link(item["funder"], "institution-link")}</dd></div>
+{co_pi_fact}
+<div class="project-funder-fact"><dt>Funder</dt><dd>{logo_link(funder, "institution-link")}</dd></div>
 </dl>
 ```
 :::::
+
+::::: {{.project-map-column}}
+:::: {{.project-map-slot}}
+::::
+
+:::::
+
+```{{=html}}
+<div class="project-partners project-institutions"><p><strong>Collaborating institutions</strong></p><div class="project-institution-logos"><div class="project-host">{host_logo}<span>Host institution</span></div>{logos}</div></div>
+```
 
 :::::::
 """

@@ -5,6 +5,8 @@ Find the Cancer Data Science Lab at the University of Trieste or get in touch wi
 ::: {.contact-layout}
 
 ::: {.contact-panel}
+<img class="contact-units-logo" src="assets/units-research.svg" alt="University of Trieste">
+
 **Cancer Data Science Laboratory**\
 Section of Informatics\
 Department of Mathematics, Informatics and Geosciences\

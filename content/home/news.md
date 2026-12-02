@@ -34,8 +34,8 @@ image_alt = "Evolutionary tree, sequencing data and computational outputs"
 href = "papers.html#paper-preprints"
 
 [[items]]
-date = "2025–2026"
-title = "AIRC BRIDGE supports our work on therapy resistance"
+date = "2026"
+title = "AIRC Bridge Grant supports our work on therapy resistance"
 text = "The project develops artificial-intelligence methods to connect clonal evolution, phenotype and treatment response."
 image = "assets/project-airc-bridge.webp"
 image_alt = "Tumour clones evolving under treatment"

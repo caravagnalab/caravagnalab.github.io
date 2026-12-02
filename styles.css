@@ -898,12 +898,14 @@ body:not(.home) #title-block-header {
 .join-panel h2 { margin-top: 24px; }
 .thesis-meta { color: var(--muted); font-size: .9rem; }
 
-/* Keep filled actions in the same colour family through hover and press. */
-:is(.primary, .outreach-invite, .contact-float a):hover { background: #38215f; color: white; text-decoration: underline; }
+/* Shared states for filled actions. */
+:is(.primary, .outreach-invite, .contact-float a):hover { background: white; color: var(--purple); box-shadow: inset 0 0 0 1px var(--purple); }
 :is(.primary, .outreach-invite, .contact-float a):active { background: #2b194a; color: white; }
 :is(.primary, .outreach-invite, .contact-float a):focus-visible {
-  outline: 2px solid white;
-  outline-offset: -4px;
+  background: white;
+  color: var(--purple);
+  outline: 2px solid var(--purple);
+  outline-offset: -3px;
 }
 
 /* Shade the existing fill without changing the text or the selected state. */
@@ -917,3 +919,22 @@ body:not(.home) #title-block-header {
     box-shadow: inset 0 0 0 100vmax rgb(0 0 0 / 9%);
   }
 }
+
+/* Project details use a shared facts block and full-width institution row. */
+.funded-project .project-institutions { grid-area: 3 / 1 / 4 / -1; margin-top: 24px; padding: 14px 0 0; border-top: 1px solid var(--rule); background: transparent; }
+.project-institution-logos { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 24px; max-width: none; }
+.project-institutions .project-partner img { width: clamp(72px, 11vw, 128px); height: 46px; object-fit: contain; }
+.funded-project .project-funder-fact .institution-link img { width: min(100%, 150px); height: 64px; }
+.project-facts-grid .project-source { display: inline-block; margin-top: 4px; font-size: .79rem; }
+@media (min-width: 661px) {
+  .funded-project { grid-template-columns: minmax(0, 1.25fr) minmax(0, .9fr); }
+  .funded-project .project-details-column { grid-area: 2 / 1; }
+  .funded-project .project-map-column { grid-area: 2 / 2; }
+}
+@media (max-width: 660px) {
+  .funded-project .project-institutions { grid-area: auto; margin-top: 8px; }
+}
+
+.project-host { display: grid; justify-items: start; font-size: .78rem; color: var(--muted); }
+.project-funding-share { display: block; font-size: .82rem; }
+.contact-units-logo { display: block; width: 140px; max-width: 100%; margin-bottom: 16px; }

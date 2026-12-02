@@ -4,6 +4,7 @@ project:
   render:
     - "*.qmd"
   resources:
+    - assets/units-research.svg
     - assets/news-*.png
     - assets/project-airc-bridge.webp
     - assets/lab-mark.svg
