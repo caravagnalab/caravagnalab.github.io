@@ -1,47 +1,6 @@
 ---
 title: "People"
+description: "People in the Cancer Data Science Lab"
 ---
 
-::: {.lede}
-Directory structure for the full team, including visiting researchers and alumni.
-:::
-
-::: {.directory.people-directory}
-## Group leader
-
-::: {.person-row}
-[Photo]{.portrait-placeholder}
-
-### Name placeholder
-
-Principal investigator · Research interests, affiliation and contact.
-:::
-
-## Postdoctoral researchers
-
-::: {.person-row}
-[Photo]{.portrait-placeholder}
-
-### Name placeholder
-
-Research focus and contact.
-:::
-
-## Doctoral researchers
-
-::: {.person-row}
-[Photo]{.portrait-placeholder}
-
-### Name placeholder
-
-Doctoral programme, thesis topic and co-supervision.
-:::
-
-## Students and visitors
-
-Placeholder for the complete list of MSc and BSc students and visiting researchers.
-
-## Alumni
-
-Placeholder for the full alumni directory, including thesis links or subsequent positions where available.
-:::
+{{< include content/team/directory.md >}}

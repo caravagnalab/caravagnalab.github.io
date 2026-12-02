@@ -4,12 +4,17 @@ project:
   render:
     - "*.qmd"
   resources:
+    - assets/news-*.png
+    - assets/project-airc-bridge.webp
     - assets/lab-mark.svg
+    - content/team/images/**
   pre-render:
     - python3 scripts/build_thesis_projects.py
+    - python3 scripts/build_home_news.py
     - python3 scripts/build_funded_projects.py
     - python3 scripts/build_publications.py
     - python3 scripts/build_software.py
+    - python3 scripts/build_team_page.py
 
 website:
   title: "Cancer Data Science Lab"
@@ -22,16 +27,24 @@ website:
     right:
       - href: index.qmd
         text: Home
-      - research.qmd
+      - href: research.qmd
+        text: Research
       - papers.qmd
       - software.qmd
       - people.qmd
       - outreach.qmd
       - join.qmd
+      - contacts.qmd
   page-footer:
     left: "Cancer Data Science Lab · University of Trieste, Italy"
     right: |
-      [Talks & Outreach](outreach.qmd) · [Contact & Visit](join.qmd#contact)
+      [Talks & Outreach](outreach.qmd) · [Contacts](contacts.qmd)
+
+      <nav class="contact-float" aria-label="Lab quick links">
+      <a href="contacts.html#contact-email"><i class="bi bi-envelope" aria-hidden="true"></i> Contact us</a>
+      <a href="https://github.com/caravagnalab"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+      <a href="https://scholar.google.com/citations?user=iktXWosAAAAJ&amp;hl=en"><i class="bi bi-mortarboard" aria-hidden="true"></i> PI’s Scholar</a>
+      </nav>
 
 format:
   html:

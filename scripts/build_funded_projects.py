@@ -92,14 +92,11 @@ def panel(item):
 ::::
 
 ```{{=html}}
-<div class="project-facts">
-<p><strong>Funding</strong></p>
-<p>{funding}</p>
-<div class="project-funder"><p><strong>Funder</strong></p>
-<p>{logo_link(item["funder"], "institution-link")}</p></div>
-<p><strong>Principal Investigator</strong></p>
-<p>{escape(item["principal_investigator"])}</p>
-</div>
+<dl class="project-facts project-facts-grid">
+<div><dt>Funding</dt><dd>{funding}</dd></div>
+<div><dt>Principal Investigator</dt><dd>{escape(item["principal_investigator"])}</dd></div>
+<div><dt>Funder</dt><dd>{logo_link(item["funder"], "institution-link")}</dd></div>
+</dl>
 ```
 :::::
 

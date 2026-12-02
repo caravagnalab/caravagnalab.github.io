@@ -2,7 +2,7 @@
 
 Quarto sources for the lab website. Use `./preview-site.sh` for a local preview.
 Quarto runs the generators in `scripts/` before rendering. Edit the source
-pages and the data in `content/` rather than the generated pages in `_site/`.
+pages and data using the [content guide](content/README.md).
 
 Publications use the snapshots in `content/publications/`. The GitHub Pages
 workflow refreshes the Scholar catalogue and checks preprint publication links

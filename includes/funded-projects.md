@@ -45,14 +45,11 @@ We develop AI methods that connect genomic alterations and cell phenotypes with 
 ::::
 
 ```{=html}
-<div class="project-facts">
-<p><strong>Funding</strong></p>
-<p><a class="project-source" href="https://portale.units.it/en/news/airc-foundation-funds-two-units-projects-ai-key-tool-cancer-research">≈ €100,000</a></p>
-<div class="project-funder"><p><strong>Funder</strong></p>
-<p><a href="https://www.airc.it/" class="institution-link" aria-label="Fondazione AIRC"><img src="assets/funder-airc.png" alt=""></a></p></div>
-<p><strong>Principal Investigator</strong></p>
-<p>Giulio Caravagna, University of Trieste</p>
-</div>
+<dl class="project-facts project-facts-grid">
+<div><dt>Funding</dt><dd><a class="project-source" href="https://portale.units.it/en/news/airc-foundation-funds-two-units-projects-ai-key-tool-cancer-research">≈ €100,000</a></dd></div>
+<div><dt>Principal Investigator</dt><dd>Giulio Caravagna, University of Trieste</dd></div>
+<div><dt>Funder</dt><dd><a href="https://www.airc.it/" class="institution-link" aria-label="Fondazione AIRC"><img src="assets/funder-airc.png" alt=""></a></dd></div>
+</dl>
 ```
 :::::
 
@@ -81,14 +78,11 @@ Long reads can reveal molecular events that shorter reads cannot link. We develo
 ::::
 
 ```{=html}
-<div class="project-facts">
-<p><strong>Funding</strong></p>
-<p><a class="project-source" href="https://caravagnalab.github.io/projects.html">€250,000 total · ≈ €140,000 for the lab</a></p>
-<div class="project-funder"><p><strong>Funder</strong></p>
-<p><a href="https://www.mur.gov.it/" class="institution-link" aria-label="Italian Ministry of University and Research"><img src="assets/funder-mur.png" alt=""></a></p></div>
-<p><strong>Principal Investigator</strong></p>
-<p>Giulio Caravagna, University of Trieste</p>
-</div>
+<dl class="project-facts project-facts-grid">
+<div><dt>Funding</dt><dd><a class="project-source" href="https://caravagnalab.github.io/projects.html">€250,000 total · ≈ €140,000 for the lab</a></dd></div>
+<div><dt>Principal Investigator</dt><dd>Giulio Caravagna, University of Trieste</dd></div>
+<div><dt>Funder</dt><dd><a href="https://www.mur.gov.it/" class="institution-link" aria-label="Italian Ministry of University and Research"><img src="assets/funder-mur.png" alt=""></a></dd></div>
+</dl>
 ```
 :::::
 
@@ -117,14 +111,11 @@ This programme combined longitudinal bulk and single-cell sequencing of haematol
 ::::
 
 ```{=html}
-<div class="project-facts">
-<p><strong>Funding</strong></p>
-<p><a class="project-source" href="https://caravagnalab.github.io/projects.html">€500,000</a></p>
-<div class="project-funder"><p><strong>Funder</strong></p>
-<p><a href="https://www.airc.it/" class="institution-link" aria-label="Fondazione AIRC"><img src="assets/funder-airc.png" alt=""></a></p></div>
-<p><strong>Principal Investigator</strong></p>
-<p>Giulio Caravagna, University of Trieste</p>
-</div>
+<dl class="project-facts project-facts-grid">
+<div><dt>Funding</dt><dd><a class="project-source" href="https://caravagnalab.github.io/projects.html">€500,000</a></dd></div>
+<div><dt>Principal Investigator</dt><dd>Giulio Caravagna, University of Trieste</dd></div>
+<div><dt>Funder</dt><dd><a href="https://www.airc.it/" class="institution-link" aria-label="Fondazione AIRC"><img src="assets/funder-airc.png" alt=""></a></dd></div>
+</dl>
 ```
 :::::
 
