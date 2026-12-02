@@ -782,3 +782,14 @@ body:not(.home) #title-block-header {
   .outreach-video { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .outreach-media { width: 80%; }
 }
+
+.join-views { width: fit-content; flex-wrap: wrap; margin-bottom: 20px; }
+.join-panel { max-width: 930px; margin-bottom: 24px; }
+.join-panel[hidden] { display: none; }
+.join-panel h2 { margin-top: 24px; }
+.thesis-meta { color: var(--muted); font-size: .9rem; }
+.join-views [data-paper-view="paper-preprints"] { --join-tint: #e3f2ee; --join-ink: #1d6254; }
+.join-views [data-paper-view="paper-highlights"] { --join-tint: #eee7f8; --join-ink: #54347e; }
+.join-views [data-paper-view="paper-all"] { --join-tint: #faecd8; --join-ink: #80511c; }
+.join-views button { background: var(--join-tint); color: var(--join-ink); }
+.join-views button[aria-pressed="true"] { background: var(--join-ink); color: white; }

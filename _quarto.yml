@@ -6,6 +6,7 @@ project:
   resources:
     - assets/lab-mark.svg
   pre-render:
+    - python3 scripts/build_thesis_projects.py
     - python3 scripts/build_funded_projects.py
     - python3 scripts/build_publications.py
     - python3 scripts/build_software.py
