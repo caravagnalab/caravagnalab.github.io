@@ -3,6 +3,11 @@ name = "Marika Mansueto"
 category = "phd"
 role = "ADSAI · 42nd cycle"
 order = 26
+email = "marika.mansueto@phd.units.it"
+research_interests = ["Statistical learning", "Bayesian modelling", "Cancer data science"]
+photo = "content/team/images/whiteboard/marika-mansueto.webp"
 +++
+Co-supervised with Leonardo Egidi
 
-[PhD programme directory, University of Trieste](https://phd.units.it/en/dot21l8ayp/phd-students).
+- MSc in Data Science, University of Bari.
+- BSc in Statistical Sciences, University of Bari.
