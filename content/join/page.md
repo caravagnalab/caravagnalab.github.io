@@ -1,10 +1,14 @@
-::: {.lede}
-Develop your next research project with the Cancer Data Science Lab at the University of Trieste.
+::: {.lede .join-intro}
+Find out how to join the Cancer Data Science Lab at the University of Trieste and what you need to do before getting in touch.
+:::
+
+::: {.join-notice role="note" aria-label="Enquiry policy"}
+**Please read the requirements before writing.** We receive a high volume of enquiries every week. Requests that do not meet the requirements on this page will be rejected without a reply.
 :::
 
 <div class="publication-views join-views" role="group" aria-label="Ways to join" hidden>
 <button type="button" aria-controls="host-application" data-paper-view="paper-preprints">Host your application</button>
-<button type="button" aria-controls="visiting-phd" data-paper-view="paper-highlights">Visiting PhD</button>
+<button type="button" aria-controls="visiting-phd" data-paper-view="paper-highlights">Join for a PhD</button>
 <button type="button" aria-controls="thesis-projects" data-paper-view="paper-all">MSc/BSc thesis</button>
 </div>
 
@@ -34,6 +38,16 @@ Include the fellowship name and deadline in your email, and get in touch well ah
 :::
 
 ::: {#visiting-phd .join-panel}
+## Apply for a PhD
+
+To start a PhD with the lab, apply through the University of Trieste’s [official ADSAI admissions page](https://phd.units.it/en/node/231). The university publishes a call each year and may run more than one selection session. Follow the eligibility rules, deadlines and application instructions in the call.
+
+An independent selection committee assesses applications. The lab PI cannot influence its decisions. The lab may fund doctoral scholarships or supervise projects listed in the call. Check the published call and its ADSAI attachment to see which positions are available.
+
+Once the call is published, you may contact us with a specific question about a listed lab project or scholarship. **We do not respond to unsolicited PhD applications or CVs sent by email.**
+
+## Visit during your PhD
+
 We welcome PhD students from other institutions who want to spend part of their doctorate working with us in Trieste.
 
 To propose a visit, send us:

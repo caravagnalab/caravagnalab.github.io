@@ -892,6 +892,22 @@ body:not(.home) #title-block-header {
 
 
 
+.lede.join-intro {
+  max-width: 70ch;
+  margin-bottom: 16px;
+  color: var(--purple);
+  font-weight: 600;
+}
+.join-intro p,
+.join-notice p { margin: 0; }
+.join-notice {
+  max-width: 930px;
+  margin-bottom: 22px;
+  padding: 14px 18px;
+  border-radius: 6px;
+  background: #bf163a;
+  color: #fff;
+}
 .join-views { width: fit-content; flex-wrap: wrap; margin-bottom: 20px; }
 .join-panel { max-width: 930px; margin-bottom: 24px; }
 .join-panel[hidden] { display: none; }

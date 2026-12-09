@@ -46,7 +46,10 @@ def read_record(path: Path) -> dict:
     match = re.match(r"^\+\+\+\n(.*?)\n\+\+\+\n?(.*)$", text, re.S)
     if not match:
         raise ValueError(f"{path}: expected TOML front matter delimited by +++")
-    data = tomllib.loads(match.group(1))
+    try:
+        data = tomllib.loads(match.group(1))
+    except tomllib.TOMLDecodeError as error:
+        raise ValueError(f"{path}: invalid TOML front matter: {error}") from error
     data["background"] = match.group(2).strip()
     data["source"] = path.name
     return data
