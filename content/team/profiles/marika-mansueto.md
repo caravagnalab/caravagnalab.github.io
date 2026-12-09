@@ -5,7 +5,7 @@ role = "ADSAI · 42nd cycle"
 order = 26
 email = "marika.mansueto@phd.units.it"
 research_interests = ["Statistical learning", "Bayesian modelling", "Cancer data science"]
-photo = "content/team/images/whiteboard/marika-mansueto.webp"
+photo = "content/team/images/whiteboard/marika-mansueto-retouch.webp"
 +++
 Co-supervised with Leonardo Egidi
 

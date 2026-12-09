@@ -807,6 +807,23 @@ body:not(.home) #title-block-header {
 .people-trigger:hover { color: var(--purple); text-decoration: underline; }
 .people-portrait { display: grid; width: min(112px, 100%); aspect-ratio: 1; place-items: center; overflow: hidden; border-radius: 6px; background: var(--lavender); color: var(--purple); }
 .people-portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
+/* Balance face scale with shoulder room in the whiteboard portraits. */
+.people-portrait img[src*="/whiteboard/"] {
+  transform: translate(var(--portrait-x, 0%), var(--portrait-y, 0%)) scale(var(--portrait-scale, 1));
+}
+.people-portrait img[src$="/alice-antonello.webp"] { --portrait-scale: 1.1128; --portrait-x: 1.16%; --portrait-y: 5.64%; }
+.people-portrait img[src$="/azad-sadr.webp"] { --portrait-scale: 1.0505; --portrait-x: -1.22%; --portrait-y: 2.52%; }
+.people-portrait img[src$="/davide-testa.webp"] { --portrait-scale: 1.1446; --portrait-x: -1.97%; --portrait-y: 7.23%; }
+.people-portrait img[src$="/edoardo-insaghi.webp"] { --portrait-scale: 1.2500; --portrait-x: -1.21%; --portrait-y: 12.50%; }
+.people-portrait img[src$="/elena-buscaroli.webp"] { --portrait-scale: 1.0224; --portrait-x: -0.60%; --portrait-y: 1.12%; }
+.people-portrait img[src$="/elena-rivaroli.webp"] { --portrait-scale: 1.1825; --portrait-x: -0.55%; --portrait-y: 9.13%; }
+.people-portrait img[src$="/eleonora-tiozzo.webp"] { --portrait-scale: 1.0000; --portrait-x: 0%; --portrait-y: 0.00%; }
+.people-portrait img[src$="/eriseld-krasniqi.webp"] { --portrait-scale: 1.2500; --portrait-x: -0.56%; --portrait-y: 12.50%; }
+.people-portrait img[src$="/giorgia-gandolfi.webp"] { --portrait-scale: 1.0795; --portrait-x: 0.11%; --portrait-y: 3.97%; }
+.people-portrait img[src$="/lucrezia-valeriani.webp"] { --portrait-scale: 1.0382; --portrait-x: 1.91%; --portrait-y: 1.91%; }
+.people-portrait img[src$="/matteo-caiola.webp"] { --portrait-scale: 1.1516; --portrait-x: -0.06%; --portrait-y: 7.58%; }
+.people-portrait img[src$="/sara-cocomello.webp"] { --portrait-scale: 1.1513; --portrait-x: -2.30%; --portrait-y: 7.56%; }
+.people-portrait img[src$="/virginia-gazziero.webp"] { --portrait-scale: 1.0725; --portrait-x: 0.10%; --portrait-y: 3.63%; }
 .people-avatar { font-size: 2rem; line-height: 1; }
 .people-dialog { position: fixed; width: min(920px, calc(100% - 32px)); max-height: 88dvh; padding: 32px; border: 1px solid var(--rule); border-radius: 10px; background: var(--paper); color: var(--ink); }
 .people-dialog::backdrop { background: rgb(27 32 48 / 55%); }
@@ -818,6 +835,7 @@ body:not(.home) #title-block-header {
 .people-grid:has(.people-profile-lead) { grid-template-columns: minmax(0, 1fr); }
 .people-profile-lead .people-trigger { width: min(154px, 100%); font-size: 1.05rem; }
 .people-profile-lead .people-portrait { width: min(154px, 100%); }
+.people-profile-lead .people-portrait img { transform: scale(1.14); transform-origin: 50% 30%; }
 .people-profile-layout { display: grid; grid-template-columns: minmax(0, 248px) minmax(0, 1fr); align-items: start; gap: clamp(20px, 4vw, 42px); }
 .people-profile-sidebar .people-portrait { width: 100%; aspect-ratio: 4 / 5; }
 .people-profile-main h2 { font-size: clamp(1.45rem, 3.8vw, 2.45rem); overflow-wrap: anywhere; }
