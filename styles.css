@@ -901,13 +901,16 @@ body:not(.home) #title-block-header {
 .join-intro p,
 .join-notice p { margin: 0; }
 .join-notice {
+  --join-notice-red: #bf163a;
   max-width: 930px;
   margin-bottom: 22px;
   padding: 14px 18px;
   border-radius: 6px;
-  background: #bf163a;
+  background: var(--join-notice-red);
   color: #fff;
 }
+.join-views [aria-controls="visiting-phd"] { --view-tint: #e4eef9; --view-ink: #22578a; }
+.join-views [data-paper-view="research-internship"] { --view-tint: #f7e3ed; --view-ink: #862a55; }
 .join-views { width: fit-content; flex-wrap: wrap; margin-bottom: 20px; }
 .join-panel { max-width: 930px; margin-bottom: 24px; }
 .join-panel[hidden] { display: none; }
